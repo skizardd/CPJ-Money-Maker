@@ -20,6 +20,7 @@ env/
 
 # App-generated files
 auto_order_theme.json
+run.bat
 
 # OS
 Thumbs.db
