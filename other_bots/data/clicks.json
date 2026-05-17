@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "recorded_at": "2025-10-07T00:07:18",
+    "resolution_hint": "2560x1440",
+    "unit": "seconds",
+    "min_hold_threshold": 0.1
+  },
+  "events": [
+    {
+      "t": 1.353851,
+      "x": 1138,
+      "y": 1196,
+      "type": "click"
+    },
+    {
+      "t": 7.157877,
+      "x": 1282,
+      "y": 711,
+      "type": "hold",
+      "hold_seconds": 0.124009
+    }
+  ]
+}

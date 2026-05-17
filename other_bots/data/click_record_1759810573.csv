@@ -1,0 +1,11 @@
+# Click recording (window-limited)
+# Target window,Play Now! | Club Penguin Journey - Google Chrome
+# Start timestamp,1759810573.903159
+# Total duration seconds,9.477238
+
+index,type,button,screen_x,screen_y,client_x,client_y,timestamp,delta_since_prev_seconds
+0,press,Button.left,680,461,584,419,1759810573.903159,0.000000
+1,release,Button.left,680,461,584,419,1759810573.981161,0.078001
+2,press,Button.left,1271,586,1175,544,1759810580.751030,6.769869
+3,release,Button.left,1271,586,1175,544,1759810580.862041,0.111011
+4,press,Button.left,3130,369,3034,327,1759810583.236368,2.374328

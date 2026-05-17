@@ -1,0 +1,6 @@
+customtkinter
+pystray
+pillow
+pyautogui
+keyboard
+pywin32

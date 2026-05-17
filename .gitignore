@@ -1,0 +1,26 @@
+# IntelliJ / PyCharm
+.idea/
+*.iml
+out/
+gen/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# App-generated files
+auto_order_theme.json
+
+# OS
+Thumbs.db
+.DS_Store

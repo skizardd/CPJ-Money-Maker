@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "window_title": "Play Now! | Club Penguin Journey - Google Chrome",
+    "recorded_at": "2025-10-06 23:40:28",
+    "coordinate_basis": "client",
+    "focus_policy": "activate_only"
+  },
+  "calibration": {
+    "enabled": true,
+    "offset": [
+      522,
+      275
+    ]
+  },
+  "events": [
+    {
+      "t": 0.08912650030106306,
+      "action": "down",
+      "button": "left",
+      "cx": 815,
+      "cy": 531,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.08102769963443279,
+      "action": "up",
+      "button": "left",
+      "cx": 815,
+      "cy": 531,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.05135049996897578,
+      "action": "down",
+      "button": "left",
+      "cx": 1161,
+      "cy": 722,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.07677300041541457,
+      "action": "up",
+      "button": "left",
+      "cx": 1161,
+      "cy": 722,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.01824089977890253,
+      "action": "down",
+      "button": "left",
+      "cx": 1193,
+      "cy": 989,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.07291059987619519,
+      "action": "up",
+      "button": "left",
+      "cx": 1193,
+      "cy": 989,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.0021970998495817184,
+      "action": "up",
+      "button": "left",
+      "cx": 1319,
+      "cy": 1110,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.17715519992634654,
+      "action": "down",
+      "button": "left",
+      "cx": 1194,
+      "cy": 944,
+      "sx": null,
+      "sy": null
+    },
+    {
+      "t": 0.009132999926805496,
+      "action": "up",
+      "button": "left",
+      "cx": 1194,
+      "cy": 944,
+      "sx": null,
+      "sy": null
+    }
+  ]
+}
