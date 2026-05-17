@@ -1,4 +1,4 @@
-# ☕🍕 CPJ Money Maker
+# CPJ Money Maker
 
 A Windows desktop automation bot for Club Penguin Journey ordering workflows.
 
